@@ -40,7 +40,7 @@ sponsors [Bitcoin Park](https://bitcoinpark.co/) for hosting us and for providin
 
 #### Events
 
-- [Agents Anonymous — Sat, Dec 26 @ 9:00a at Bitcoin Park](https://www.meetup.com/bitcoinpark/events/317724549/)
+- [State of The Network at Bitcoin Park - Wed, Jan 20](https://bitcoinpark.com/forum/)
 - [Nashville Energy & Mining Summit 2027 — January 21 at Bitcoin Park](https://www.meetup.com/bitcoinpark/events/317673289/)
 
 #### News
@@ -88,6 +88,15 @@ sponsors [Bitcoin Park](https://bitcoinpark.co/) for hosting us and for providin
 #### New Work/Research
 
 - [Design for a Bitcoin cryptography upgrade](https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338)
+  - [SHRINCS: an efficient hash-based signature scheme for Bitcoin (first draft)](https://groups.google.com/g/bitcoindev/c/HbVboXIFiG8)
+    - [bdk-shrincs-walkthrough: what works and what breaks when a BDK wallet spends SHRINCS coins](https://github.com/reez/bdk-shrincs-walkthrough)
+    - [felt: a wallet built on BDK with a quantum vault](https://github.com/swedishfrenchpress/felt)
+    - [Peach Quantum Wallet: a desktop wallet for PQSB quantum vaults](https://github.com/AlexBrou/peach-quantum-wallet)
+    - [Foundation: SHRINCS and Espresso post-quantum research apps for Passport Prime](https://github.com/Foundation-Devices/pq-keyos-apps)
+  - [Anthropic and OpenAI: joint statement on weaknesses found in internet cryptography](https://www.anthropic.com/news/joint-statement-cryptography)
+    - [Anthropic: AI-found attack on lattice (post-quantum) cryptography](https://x.com/AnthropicAI/status/2127538548119339339)
+    - [Eight-company joint statement on moving to post-quantum cryptography](https://x.com/AnthropicAI/status/2128328091781226844)
+  - [Satoshi on moving to a stronger signature: "Major Meltdown" (2010)](https://bitcointalk.org/index.php?topic=202.msg2133#msg2133)
 - [Separate leaf types for ECC and PQC scripts](https://delvingbitcoin.org/t/separate-leaf-types-for-ecc-and-pqc-scripts/3288)
 - [Exploiting Wallet Rebroadcast to Link Addresses to Node IPs and More](https://delvingbitcoin.org/t/exploiting-wallet-rebroadcast-to-link-addresses-to-node-ips-and-more/3123)
 - [A STARK proof of Bitcoin's UTXO set at block 972,500, with circuits proven in Lean](https://delvingbitcoin.org/t/a-stark-proof-of-bitcoins-utxo-set-at-block-972-500-with-circuits-proven-in-lean/3070)
