@@ -45,12 +45,14 @@ sponsors [Bitcoin Park](https://bitcoinpark.co/) for hosting us and for providin
 
 #### News
 
+- [Cloudflare](https://x.com/search?q=Cloudflare%20%28down%20OR%20outage%20OR%20rumors%29%20since%3A2026-12-08%20until%3A2026-12-09&src=typed_query&f=top)
 - [Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities (ONCD, NSA, CISA)](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities)
 - [NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
 - [Joint statement on post-quantum signature prioritization](https://delvingbitcoin.org/t/joint-statement-on-post-quantum-signature-prioritization/3166)
 - [Anthropic and OpenAI: joint statement on weaknesses found in internet cryptography](https://www.anthropic.com/news/joint-statement-cryptography)
   - [Anthropic: AI-found attack on lattice (post-quantum) cryptography](https://x.com/AnthropicAI/status/2127538548119339339)
   - [Eight-company joint statement on moving to post-quantum cryptography](https://x.com/AnthropicAI/status/2128328091781226844)
+- [Anthropic - "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on."](https://claude.com/changelog/cyber-safeguards-cryptanalysis)
 - [Public Electrum servers exploiting CVE-2026-117601](https://bnoc.xyz/t/public-electrum-servers-exploiting-cve-2026-117601/215)
 - [Luxor: unauthorized redirect of hashrate through Commander](https://x.com/luxor/status/2122018094914601464)
 - [SECURITY ALERT: Bitcoin Hashrate Hijacking Detected on Stratum V1](https://braiins.com/blog/bitcoin-hashrate-hijacking-unencrypted-stratum-v1)
